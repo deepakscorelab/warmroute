@@ -4,6 +4,10 @@
 
 > Built for WeMakeDevs × AWS **Winter Hacks 2026** (Bharat Builds Tour, Event 03), 17–20 Dec 2026.
 
+**Demo video:** [Watch the WarmRoute demo on YouTube](https://youtu.be/DZNgipx6Q1I)
+
+[![WarmRoute demo video](https://img.youtube.com/vi/DZNgipx6Q1I/hqdefault.jpg)](https://youtu.be/DZNgipx6Q1I)
+
 Every winter, people sleep on Delhi's pavements while beds in the city's night shelters (run by the Delhi Urban Shelter Improvement Board, DUSIB) stay empty a few kilometres away. A passer-by who wants to help has no way to know which shelter has room, whether it will take this person, or how to get them there.
 
 WarmRoute turns that into one flow:
